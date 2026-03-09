@@ -7,7 +7,7 @@ The purpose of this project was to practice **data visualization and business an
 ---
 
 ## Dashboard Preview
-<img width="1122" height="625" alt="dashboard" src="https://github.com/user-attachments/assets/7afd8add-e025-458d-bbae-22fc7f09c84e" />
+<img width="1428" height="801" alt="image" src="https://github.com/user-attachments/assets/799ef84a-e6fe-4ffd-8a0f-fac199179862" />
 
 
 ---
